@@ -2,8 +2,6 @@
 
 53 ready-to-use marketing skills packaged for **Google Antigravity** (`~/.gemini/config/skills/`).
 
-> **Attribution:** These skills are sourced from [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) by Corey Haines under the **MIT License** (see [LICENSE](LICENSE)). This repository packages them with a one-command installer tailored for Google Antigravity.
-
 ## Quick Install (Google Antigravity)
 
 ### Linux / macOS
@@ -37,4 +35,4 @@ Copy-Item -Recurse -Force "antigravity-marketingskills\skills\*" $dest
 
 ## License
 
-MIT License — see [LICENSE](LICENSE). Original skills copyright (c) 2025 Corey Haines.
+MIT License — see [LICENSE](LICENSE).
