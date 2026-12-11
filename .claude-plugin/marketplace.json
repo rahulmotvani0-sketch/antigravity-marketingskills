@@ -1,0 +1,13 @@
+{
+  "name": "antigravity-marketingskills",
+  "owner": {
+    "name": "Rahul Motvani"
+  },
+  "plugins": [
+    {
+      "name": "antigravity-marketingskills",
+      "source": "./",
+      "description": "53 marketing skills for Google Antigravity and AI coding agents — CRO, copywriting, SEO, social, analytics, and growth."
+    }
+  ]
+}

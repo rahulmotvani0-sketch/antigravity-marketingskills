@@ -1,0 +1,12 @@
+{
+  "name": "antigravity-marketingskills",
+  "description": "53 marketing skills for Google Antigravity, Codex, and AI agents — CRO, copywriting, SEO, paid ads, analytics, and growth.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Rahul Motvani"
+  },
+  "homepage": "https://github.com/rahulmotvani0-sketch/antigravity-marketingskills",
+  "repository": "https://github.com/rahulmotvani0-sketch/antigravity-marketingskills",
+  "license": "MIT",
+  "skills": "./skills/"
+}
