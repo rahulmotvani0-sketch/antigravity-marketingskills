@@ -1,0 +1,13 @@
+{
+  "skill": "indie-game-apk-launch",
+  "evals": [
+    {
+      "prompt": "We are skipping Google Play for our beta and releasing the Android APK directly on our website. What should we check and show on the download page?",
+      "expected": "Covers version, min Android SDK, size, SHA-256 checksum, apksigner v2 cert continuity, CDN cache-busting, and mobile page verification."
+    },
+    {
+      "prompt": "Design a playtest guide for 15-20 first-time players testing our offline Android APK.",
+      "expected": "Specifies uncoached single-instruction protocol, observable comprehension criteria, and closing social/retention question."
+    }
+  ]
+}

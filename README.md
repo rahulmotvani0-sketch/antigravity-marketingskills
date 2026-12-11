@@ -3,9 +3,9 @@
 [![Validate Skills](https://github.com/rahulmotvani0-sketch/antigravity-marketingskills/actions/workflows/validate-skills.yml/badge.svg)](https://github.com/rahulmotvani0-sketch/antigravity-marketingskills/actions/workflows/validate-skills.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
-**53 ready-to-use marketing skills** packaged for **Google Antigravity** and compatible with Claude Code, OpenAI Codex, Cursor, Windsurf, and any agent supporting the `SKILL.md` open standard.
+**56 ready-to-use marketing skills** packaged for **Google Antigravity** and compatible with Claude Code, OpenAI Codex, Cursor, Windsurf, and any agent supporting the `SKILL.md` open standard.
 
-Covers CRO, copywriting, SEO, AI search optimization (GEO/AEO), paid ads, social content, email, onboarding, analytics, launches, and growth engineering.
+Covers CRO, copywriting, SEO, AI search optimization (GEO/AEO), paid ads, social content, email, onboarding, analytics, launches, growth engineering, **India-first social marketing**, **direct APK indie game launches**, and **fair-play game UX copy**.
 
 ## Quick Install
 
@@ -29,7 +29,7 @@ Copy-Item -Recurse -Force "antigravity-marketingskills\skills\*" $dest
 - **Claude Code / Codex:** Includes [`.claude-plugin/`](.claude-plugin/) and [`.codex-plugin/`](.codex-plugin/) manifests pointing to `./skills`.
 - **Cursor / Windsurf / Custom Agents:** Copy any folder from `skills/` into your agent skills directory.
 
-## All 53 Skills
+## All 56 Skills
 
 | Skill | Description |
 |---|---|
@@ -55,8 +55,11 @@ Copy-Item -Recurse -Force "antigravity-marketingskills\skills\*" $dest
 | [directory-submissions](skills/directory-submissions/) | When the user wants to list a product in startup, SaaS, AI, MCP, and review directories, or asks which directori... |
 | [emails](skills/emails/) | When the user wants to create or improve automated email sequences, or asks what to send, when, or whether an em... |
 | [events](skills/events/) | When the user wants to plan, run, sponsor, or speak at events, or asks whether an event or booth is worth the mo... |
+| [fair-play-game-copy](skills/fair-play-game-copy/) | When the user wants transparent, trust-first player copy for games with chance, rewards, virtual coins, or odds:... |
 | [free-tools](skills/free-tools/) | When the user wants to plan or build a free tool as marketing, or asks whether a tool idea is worth building or... |
 | [image](skills/image/) | When the user wants to create, generate, edit, or optimize marketing images, or asks which approach to take (gen... |
+| [india-social-marketing](skills/india-social-marketing/) | When the user wants India-first organic social media content in English, Hindi, or Hinglish for Instagram, YouTu... |
+| [indie-game-apk-launch](skills/indie-game-apk-launch/) | When the user wants to launch or distribute an Android game or app APK directly from their own website (without... |
 | [influencer-marketing](skills/influencer-marketing/) | When the user wants creator, influencer, or ambassador partnerships, or asks which creators fit, what to pay, wh... |
 | [launch](skills/launch/) | When the user wants to plan a product or feature launch, or asks whether it's ready, when to announce, or how to... |
 | [lead-magnets](skills/lead-magnets/) | When the user wants to plan or improve a lead magnet, or asks what to give away for emails or how much to ask in... |

@@ -1,0 +1,13 @@
+{
+  "skill": "fair-play-game-copy",
+  "evals": [
+    {
+      "prompt": "Write clear in-game How Odds Work copy for a 12-symbol uniform draw with 10x gross return.",
+      "expected": "Distinguishes individual 1/12 probability from k/12 match chance, explains 10x gross return vs net profit with a worked example, and avoids hot/due framing."
+    },
+    {
+      "prompt": "Review our push notification copy for a free-to-play game to make sure it isn't manipulative.",
+      "expected": "Flags fake urgency, loss-chasing, or currency-confusion phrases and rewrites using fun, honest, non-deceptive messaging."
+    }
+  ]
+}

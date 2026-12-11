@@ -1,0 +1,13 @@
+{
+  "skill": "india-social-marketing",
+  "evals": [
+    {
+      "prompt": "Write an Instagram launch post and caption in English and Hindi for our Android beta app, plus check if our bio fits in 150 characters.",
+      "expected": "Provides 4:5 portrait safe-margin visual spec, natural EN + Hindi/Hinglish caption, hashtags, alt text, and UTF-16-safe bio under 150 characters."
+    },
+    {
+      "prompt": "Plan a Diwali and Uttarayan social content calendar for an Indian casual mobile game.",
+      "expected": "Maps authentic cultural themes, Story Highlights, and non-deceptive engagement CTAs."
+    }
+  ]
+}
